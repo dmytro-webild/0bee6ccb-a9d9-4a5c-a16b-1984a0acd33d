@@ -20,7 +20,7 @@ export default function HomePage() {
           description="EMS Exteriors provides premium roofing, siding, and window solutions for your home. Quality craftsmanship you can trust."
           primaryButton={{
             text: "Get an Estimate",
-            href: "#contact"
+            href: "tel:4842979725"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/high-angle-beautiful-wooden-house-with-new-roof_23-2149343703.jpg"
           imageAlt="aerial view of house roof"
@@ -47,50 +47,50 @@ export default function HomePage() {
           hoverLabel="View Project"
           button={{
             text: "Contact Us",
-            href: "#contact"
+            href: "tel:4842979725"
           }}
           items={[
             {
               title: "Asphalt Roofing",
               imageSrc: "https://img.b2bpic.net/free-photo/exterior-home_74190-4300.jpg",
               imageAlt: "Exterior of home",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Modern Siding",
               imageSrc: "https://img.b2bpic.net/free-photo/windows-building_1122-873.jpg",
               imageAlt: "Windows of a building",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Window Sets",
               imageSrc: "https://img.b2bpic.net/free-photo/modern-apartment-building-facade-with-balconies-varied-hues_84443-73937.jpg",
               imageAlt: "Modern Apartment Building Facade with Balconies and Varied Hues",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Roofing Finish",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg",
               imageAlt: "High angle beautiful roof on wooden house",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Fiber Siding",
               imageSrc: "https://img.b2bpic.net/free-photo/photo-wood-texture-pattern_58702-15502.jpg",
               imageAlt: "Photo of wood texture pattern",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Entryway Doors",
               imageSrc: "https://img.b2bpic.net/free-photo/vintage-old-doors-windows-facade-house_169016-20604.jpg",
               imageAlt: "Vintage old doors and windows on the facade of the house",
-              href: "#contact"
+              href: "tel:4842979725"
             },
             {
               title: "Thermal Upgrade",
               imageSrc: "https://img.b2bpic.net/free-photo/man-walking-roof_1321-1040.jpg",
               imageAlt: "Man walking on the roof ",
-              href: "#contact"
+              href: "tel:4842979725"
             }
           ]}
         />
@@ -167,7 +167,7 @@ export default function HomePage() {
           description="Get answers to your exterior construction queries."
           button={{
             text: "Contact us",
-            href: "#contact"
+            href: "tel:4842979725"
           }}
           items={[
             {
@@ -201,6 +201,7 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactColumnWindow" data-webild-section-id="ContactColumnWindow-1" data-section="contact">
         <ContactColumnWindow
           title="Get a Free Exterior Quote"
+          phone="(484) 297-9725"
           submitText="Send Request"
           successText="Thank you! We will reach out with your free estimate."
           images={[

@@ -24,11 +24,15 @@ export default function Layout() {
             {
               name: "FAQ",
               href: "#faq"
+            },
+            {
+              name: "Contact",
+              href: "tel:4842979725"
             }
           ]}
           primaryButton={{
-            text: "Contact Us",
-            href: "#contact"
+            text: "Call (484) 297-9725",
+            href: "tel:4842979725"
           }}
           introDelay={1.7}
         />
@@ -38,10 +42,10 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Ready to improve your home? Contact EMS Exteriors for professional roofing, siding, window, and door solutions."
+          description="Ready to improve your home? Call EMS Exteriors at (484) 297-9725 or get in touch for professional roofing, siding, window, and door solutions."
           primaryButton={{
             text: "Get a Free Estimate",
-            href: "#contact"
+            href: "tel:4842979725"
           }}
           columns={[
             {
@@ -73,7 +77,7 @@ export default function Layout() {
                 },
                 {
                   text: "Contact",
-                  href: "#contact"
+                  href: "tel:4842979725"
                 }
               ]
             },
@@ -93,12 +97,12 @@ export default function Layout() {
                   href: "#hero"
                 },
                 {
-                  text: "Call us",
-                  href: "#contact"
+                  text: "Call (484) 297-9725",
+                  href: "tel:4842979725"
                 },
                 {
-                  text: "Email us",
-                  href: "#contact"
+                  text: "Get Free Estimate",
+                  href: "tel:4842979725"
                 }
               ]
             }
