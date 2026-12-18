@@ -39,7 +39,7 @@ const formatTime = (timeZone: string) => {
 
 const FooterLimeWordmark = ({
   description = "Start your project today. Tell us about your site and let's work together to reach your goals.",
-  primaryButton = { text: "Start a project", href: "#contact" },
+  primaryButton = { text: "Start a project", href: "tel:4842979725" },
   columns = defaultColumns,
   wordmark = "©Studio",
   logoSrc,

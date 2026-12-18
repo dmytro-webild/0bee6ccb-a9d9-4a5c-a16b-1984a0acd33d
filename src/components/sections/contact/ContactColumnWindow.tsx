@@ -13,6 +13,7 @@ type Photo = { imageSrc: string; imageAlt?: string };
 
 type ContactColumnWindowProps = {
   title?: string;
+  phone?: string;
   submitText?: string;
   successText?: string;
   sendingText?: string;
@@ -36,6 +37,7 @@ const fieldDefs = [
 
 const ContactColumnWindow = ({
   title = "Start a project",
+  phone,
   submitText = "Send message",
   successText = "Thanks, we will be in touch soon",
   sendingText = "Sending...",
@@ -71,6 +73,20 @@ const ContactColumnWindow = ({
       <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
         <div className="flex flex-col">
           <MaskedLineReveal tag="h2" text={title} className="text-balance text-[length:var(--text-h2)] leading-[1.1]" />
+          {phone && (
+            <motion.div
+              initial={reduce ? false : { opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: kit.base, ease: kit.ease, delay: 0.1 }}
+              className="mt-4 flex flex-wrap items-center gap-2"
+            >
+              <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Direct Phone:</span>
+              <a href={`tel:${phone.replace(/\D/g, "")}`} className="font-mono text-[length:var(--text-body)] font-semibold text-foreground underline decoration-primary/50 underline-offset-4 transition-colors hover:text-primary">
+                {phone}
+              </a>
+            </motion.div>
+          )}
           <motion.form
             onSubmit={form.onSubmit}
             initial={reduce ? false : { opacity: 0, y: 16 }}

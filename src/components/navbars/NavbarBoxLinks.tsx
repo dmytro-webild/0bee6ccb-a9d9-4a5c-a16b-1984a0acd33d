@@ -31,7 +31,7 @@ const NavbarBoxLinks = ({
   brand = "©Solvar",
   logoSrc,
   navItems = DEFAULT_ITEMS,
-  primaryButton = { text: "Contact us", href: "#contact" },
+  primaryButton = { text: "Contact us", href: "tel:4842979725" },
   menuText = "Menu",
   closeText = "Close",
   introDelay = 0,
